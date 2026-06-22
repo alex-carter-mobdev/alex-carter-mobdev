@@ -1,4 +1,4 @@
-<h2 align="center">Hey there, I'm <a href="https://github.com/meylis-mobdev">Alex Carter</a>👋</h3>
+<h2 align="center">Hey there, I'm <a href="https://github.com/alex-carter-mobdev">Alex Carter</a>👋</h3>
 <p align="left">Web and Mob Developer</p>
 
 ## What I'm Doing
@@ -10,7 +10,7 @@
 
 ## Frontend tools
 
-<p align="left"> <a href="https://github.com/meylis-mobdev"><img src="https://skillicons.dev/icons?i=nextjs,vite,react,ts,html,css,js,dart,flutter,nodejs,materialui,tailwind,mongodb,jquery&perline=7"> </a> </p>
+<p align="left"> <a href="https://github.com/alex-carter-mobdev"><img src="https://skillicons.dev/icons?i=nextjs,vite,react,ts,html,css,js,dart,flutter,nodejs,materialui,tailwind,mongodb,jquery&perline=7"> </a> </p>
 <h3 align="left">Tech Stack:</h3>
 
 - Vite, Next JS
@@ -34,7 +34,7 @@
 ## Activity On GitHub
 
 <p align="center">
-  <a href="https://github.com/meylis-mobdev">      
-<img title="stats" alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=meylis-mobdev&theme=dark&hide_border=true&stroke=f53b3b"/>
+  <a href="https://github.com/alex-carter-mobdev">      
+<img title="stats" alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=alex-carter-mobdev&theme=dark&hide_border=true&stroke=f53b3b"/>
 </a> 
 </p>
