@@ -14,7 +14,7 @@
   <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,html,css,sass,tailwind,materialui,jquery,nodejs,nestjs,python,postgres,flutter,dart,git,github&perline=7" alt="Working stack">
 </p>
 
-## Selected Projects
+## Best Projects
 
 <p align="left">
   <a href="https://github.com/alex-carter-mobdev/ai-bot">
