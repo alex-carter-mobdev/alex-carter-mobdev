@@ -1,40 +1,77 @@
-<h2 align="center">Hey there, I'm <a href="https://github.com/alex-carter-mobdev">Alex Carter</a>👋</h3>
-<p align="left">Web and Mob Developer</p>
-
-## What I'm Doing
-
-- Im new Freelancer
-- Working As Mobile and Web Developer
-- Now Im Building Mobile app, E-commerce
-- Learning node.js, mongo db and more
-
-## Frontend tools
-
-<p align="left"> <a href="https://github.com/alex-carter-mobdev"><img src="https://skillicons.dev/icons?i=nextjs,vite,react,ts,html,css,js,dart,flutter,nodejs,materialui,tailwind,mongodb,jquery&perline=7"> </a> </p>
-<h3 align="left">Tech Stack:</h3>
-
-- Vite, Next JS
-- Tailwind CSS
-- Typescript, React
-- Framer-motion
-- html, css, scss
-- flutter, dart
-- axios, tanstackQuery
-- javaScript, JQuery
-- Git
-
-## Contacts
-
-- [Linkedin](https://www.linkedin.com/in/alex-carter-21b7b9370 )
-- Gmail: [meylis.developer@gmail.com](mailto:meylis.developer@gmail.com)
-- [Telegram](https://t.me/Alex_Carter_mobdev)
-- Here more info about me: CV ( soon )
-- Portfolio Website ( soon )
-
-## Activity On GitHub
+<h2 align="center">Hey, I'm <a href="https://github.com/alex-carter-mobdev">Alex Carter</a> 👋</h2>
 
 <p align="center">
-  <a href="https://github.com/alex-carter-mobdev">      
-<img title="stats" alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=alex-carter-mobdev&theme=dark&hide_border=true&stroke=f53b3b"/>
-</a> 
+  <strong>Full-Stack Developer</strong><br>
+  Building modern web applications from user interface to backend and database.
+</p>
+
+---
+
+## About Me
+
+- Full-stack developer focused on building practical, maintainable web applications.
+- Working across frontend development, backend APIs, and relational databases.
+- Interested in clean architecture, thoughtful user experiences, and continuously improving as an engineer.
+
+## Tech Stack
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,html,css,sass,tailwind,materialui,jquery&perline=7" alt="Frontend technologies">
+</p>
+
+- Next.js, React, Vite
+- TypeScript, JavaScript
+- HTML, CSS, SCSS
+- Tailwind CSS, Material UI
+- Framer Motion
+- Axios, TanStack Query
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python&perline=7" alt="Backend technologies">
+</p>
+
+- Node.js
+- NestJS
+- Python
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres&perline=7" alt="PostgreSQL">
+</p>
+
+- PostgreSQL
+- psql (PostgreSQL command-line client)
+
+### Other Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,flutter,dart&perline=7" alt="Other tools and technologies">
+</p>
+
+- Git, GitHub
+- Flutter, Dart
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/alex-carter-21b7b9370)
+- [Email](mailto:meylis.developer@gmail.com)
+- [Telegram](https://t.me/Alex_Carter_mobdev)
+- CV: coming soon
+- Portfolio: coming soon
+
+## GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/alex-carter-mobdev">
+    <img
+      title="GitHub streak"
+      alt="GitHub contribution streak"
+      src="https://github-readme-streak-stats.herokuapp.com/?user=alex-carter-mobdev&theme=dark&hide_border=true"
+    >
+  </a>
 </p>
